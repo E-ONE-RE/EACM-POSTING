@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "{{appDescription}}",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Table enasarco accounting"
+  },
+  "ui5AppDetails": {
+    "appId": "eacm.zpr25n"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_5FA7874BB22CD5312E45B6D48472C3ABEDF9A31F_TM",
+    "semanticObject": "ZEACM_ZPR25N",
+    "action": "manage",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_5FA7874BB22CD5312E45B6D48472C3ABEDF9A31F_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Table enasarco accounting",
+        "subtitle": "ZPR25"
+      }
+    }
+  ]
+}

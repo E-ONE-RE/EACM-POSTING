@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>/EACM/ZCDEF</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>/EACM/SAKNR</DOMNAME>
+    <HEADLEN>21</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>20</SCRLEN2>
+    <SCRLEN3>21</SCRLEN3>
+    <DDTEXT>Debit account/F.I.R.R.</DDTEXT>
+    <REPTEXT>Debit account/F.I.R.R</REPTEXT>
+    <SCRTEXT_S>D.account</SCRTEXT_S>
+    <SCRTEXT_M>Debit account/FIRR</SCRTEXT_M>
+    <SCRTEXT_L>Debit account/F.I.R.R</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>I</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Conto debito/F.I.R.R.?</DDTEXT>
+     <REPTEXT>Conto debito/F.I.R.R.</REPTEXT>
+     <SCRTEXT_S>C/Debito</SCRTEXT_S>
+     <SCRTEXT_M>Con. debito/F.I.R.R.</SCRTEXT_M>
+     <SCRTEXT_L>Conto debito/F.I.R.R.</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

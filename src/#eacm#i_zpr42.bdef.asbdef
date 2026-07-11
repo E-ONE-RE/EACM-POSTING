@@ -1,0 +1,48 @@
+managed implementation in class /EACM/BP_I_Zpr42 unique;
+strict ( 2 );
+with draft;
+
+define behavior for /EACM/I_Zpr42 alias Zpr42
+persistent table /eacm/zpr42
+draft table /eacm/zpr42_d
+etag master LocalLastChangedAt
+lock master total etag ChangedAt
+authorization master ( global )
+{
+  field ( readonly )
+    CreatedBy,
+    CreatedAt,
+    ChangedBy,
+    ChangedAt,
+    LocalLastChangedAt;
+
+  mapping for /eacm/zpr42
+  {
+    Bukrs = bukrs;
+    Ztpag = ztpag;
+    Waerk = waerk;
+    ZcdefTri = zcdef_tri;
+    ZcfirTri = zcfir_tri;
+    ZcdefTriA = zcdef_tri_a;
+    ZcfirTriA = zcfir_tri_a;
+    ZcdefTriG = zcdef_tri_g;
+    ZcfirTriG = zcfir_tri_g;
+    Ztpca = ztpca;
+    Zrmvct = zrmvct;
+    CreatedBy = created_by;
+    CreatedAt = created_at;
+    ChangedBy = changed_by;
+    ChangedAt = changed_at;
+    LocalLastChangedAt = local_last_changed_at;
+  }
+
+  create;
+  update;
+  delete;
+
+  draft action Edit;
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Resume;
+  draft determine action Prepare;
+}

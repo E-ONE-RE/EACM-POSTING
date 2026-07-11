@@ -1,0 +1,4 @@
+@EndUserText.label: 'Maint. C_ZPR44'
+define service /EACM/M_ZPR44_SD {
+  expose /EACM/C_ZPR44 as ZPR44;
+}

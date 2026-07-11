@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "{{appDescription}}",
+    "originalLanguage": "it",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Contabilizzazione Trimestrale F.I.S.C."
+  },
+  "ui5AppDetails": {
+    "appId": "eacm.zpr42"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_5CD1EC47DFCA6A8E141557C2A052D9BBF0D04FB0_TM",
+    "semanticObject": "ZEACM_ZPR42",
+    "action": "manage",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_5CD1EC47DFCA6A8E141557C2A052D9BBF0D04FB0_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Contabilizzazione Trimestrale F.I.S.C.",
+        "subtitle": "ZPR42"
+      }
+    }
+  ]
+}

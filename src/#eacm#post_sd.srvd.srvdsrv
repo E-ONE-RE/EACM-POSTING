@@ -1,0 +1,18 @@
+@EndUserText.label: 'eACM Posting Configuration'
+define service /EACM/POST_SD {
+  expose /EACM/C_Boll   as Boll;
+  expose /EACM/C_F65    as F65;
+  expose /EACM/C_Zpr13  as Zpr13;
+  expose /EACM/C_Zpr13B as Zpr13b;
+  expose /EACM/C_Zpr13C as Zpr13c;
+  expose /EACM/C_Zpr25  as Zpr25;
+  expose /EACM/C_Zpr28  as Zpr28;
+  expose /EACM/C_Zpr31  as Zpr31;
+  expose /EACM/C_Zpr32  as Zpr32;
+  expose /EACM/C_Zpr41  as Zpr41;
+  expose /EACM/C_Zpr42  as Zpr42;
+  expose /EACM/C_Zpr43  as Zpr43;
+  expose /EACM/C_Zpr44  as Zpr44;
+  expose /EACM/C_Zprse  as ZprSE;
+  expose /EACM/C_Zprsp  as ZprSP;
+}

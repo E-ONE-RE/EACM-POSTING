@@ -1,0 +1,5 @@
+@EndUserText.label: 'Main C_ZPRSE'
+define service /EACM/M_ZPRSE_SD
+  provider contracts odata_v4_ui {
+  expose /EACM/C_Zprse as ZPRSE;
+}

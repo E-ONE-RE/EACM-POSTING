@@ -1,0 +1,4 @@
+@EndUserText.label: 'Maint. C_F65'
+define service /EACM/M_F65_SD {
+  expose /EACM/C_F65 as F65;
+}

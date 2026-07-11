@@ -1,0 +1,46 @@
+managed implementation in class /EACM/BP_I_Zpr28 unique;
+strict ( 2 );
+with draft;
+
+define behavior for /EACM/I_Zpr28 alias Zpr28
+persistent table /eacm/zpr28
+draft table /eacm/zpr28_d
+etag master LocalLastChangedAt
+lock master total etag ChangedAt
+authorization master ( global )
+{
+  field ( readonly )
+    CreatedBy,
+    CreatedAt,
+    ChangedBy,
+    ChangedAt,
+    LocalLastChangedAt;
+
+  mapping for /eacm/zpr28
+  {
+    Bukrs = bukrs;
+    Ztpag = ztpag;
+    Waerk = waerk;
+    Zcdef = zcdef;
+    Zcdefc = zcdefc;
+    Zcfir = zcfir;
+    Ztpca = ztpca;
+    ZcdefA = zcdef_a;
+    ZcfirA = zcfir_a;
+    CreatedBy = created_by;
+    CreatedAt = created_at;
+    ChangedBy = changed_by;
+    ChangedAt = changed_at;
+    LocalLastChangedAt = local_last_changed_at;
+  }
+
+  create;
+  update;
+  delete;
+
+  draft action Edit;
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Resume;
+  draft determine action Prepare;
+}

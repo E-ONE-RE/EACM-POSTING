@@ -1,0 +1,45 @@
+managed implementation in class /EACM/BP_I_F65 unique;
+strict ( 2 );
+with draft;
+
+define behavior for /EACM/I_F65 alias F65
+persistent table /eacm/f65
+draft table /eacm/f65_d
+etag master LocalLastChangedAt
+lock master total etag ChangedAt
+authorization master ( global )
+{
+  field ( readonly )
+    CreatedBy,
+    CreatedAt,
+    ChangedBy,
+    ChangedAt,
+    LocalLastChangedAt;
+
+    field ( readonly : update ) PZuonr;
+
+  mapping for /eacm/f65
+  {
+    PZuonr = p_zuonr;
+    TZuonr = t_zuonr;
+    PSgtxt = p_sgtxt;
+    TSgtxt = t_sgtxt;
+    ChangeFkdat = change_fkdat;
+    ChangeBldat = change_bldat;
+    CreatedBy = created_by;
+    CreatedAt = created_at;
+    ChangedBy = changed_by;
+    ChangedAt = changed_at;
+    LocalLastChangedAt = local_last_changed_at;
+  }
+
+  create;
+  update;
+  delete;
+
+  draft action Edit;
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Resume;
+  draft determine action Prepare;
+}

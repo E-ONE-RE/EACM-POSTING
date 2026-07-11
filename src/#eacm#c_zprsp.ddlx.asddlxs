@@ -1,0 +1,61 @@
+@Metadata.layer: #CUSTOMER
+@UI.headerInfo: {
+  typeName: 'Balance-Sheet Accrual Account',
+  typeNamePlural: 'Balance-Sheet Accrual Accounts'
+}
+annotate entity /EACM/C_Zprsp with
+{
+  @UI.facet: [{ id: 'General', type: #IDENTIFICATION_REFERENCE, label: 'Zprsp', position: 10 }]
+
+  @UI: { lineItem: [{ position: 10 }], identification: [{ position: 10 }], selectionField: [{ position: 10 }] }
+  Bukrs;
+
+  @UI: { lineItem: [{ position: 20 }], identification: [{ position: 20 }], selectionField: [{ position: 20 }] }
+  Ztpag;
+
+  @UI: { lineItem: [{ position: 30 }], identification: [{ position: 30 }], selectionField: [{ position: 30 }] }
+  Waerk;
+
+  @UI: { lineItem: [{ position: 40 }], identification: [{ position: 40 }], selectionField: [{ position: 40 }] }
+  Vkorg;
+
+  @UI: { lineItem: [{ position: 50 }], identification: [{ position: 50 }] }
+  Zcpts;
+
+  @UI: { lineItem: [{ position: 60 }], identification: [{ position: 60 }] }
+  ZcptsCs;
+
+  @UI: { lineItem: [{ position: 70 }], identification: [{ position: 70 }] }
+  Zcppm;
+
+  @UI: { lineItem: [{ position: 80 }], identification: [{ position: 80 }] }
+  ZcppmCs;
+
+  @UI: { lineItem: [{ position: 90 }], identification: [{ position: 90 }] }
+  Zcpan;
+
+  @UI: { lineItem: [{ position: 100 }], identification: [{ position: 100 }] }
+  ZcpanCs;
+
+  @UI: { lineItem: [{ position: 110 }], identification: [{ position: 110 }] }
+  Mwskz;
+
+  @UI: { lineItem: [{ position: 120 }], identification: [{ position: 120 }] }
+  Newko;
+
+  @UI.hidden: true
+  CreatedBy;
+
+  @UI.hidden: true
+  CreatedAt;
+
+  @UI.hidden: true
+  ChangedBy;
+
+  @UI.hidden: true
+  ChangedAt;
+
+  @UI.hidden: true
+  LocalLastChangedAt;
+
+}

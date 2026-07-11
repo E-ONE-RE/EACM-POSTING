@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "{{appDescription}}",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Data for the accounting"
+  },
+  "ui5AppDetails": {
+    "appId": "eacm_boll"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_C6338DCA77D1C8E087DAFC4EC5A4CA4750EF2186_TM",
+    "semanticObject": "ZEACM_BOLL",
+    "action": "manage",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_C6338DCA77D1C8E087DAFC4EC5A4CA4750EF2186_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Data for the accounting"
+      }
+    }
+  ]
+}

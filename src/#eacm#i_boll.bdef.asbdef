@@ -1,0 +1,44 @@
+managed implementation in class /EACM/BP_I_boll unique;
+strict ( 2 );
+with draft;
+
+define behavior for /EACM/I_Boll alias Boll
+persistent table /eacm/boll
+draft table /eacm/boll_d
+etag master LocalLastChangedAt
+lock master total etag ChangedAt
+authorization master ( global )
+{
+  field ( readonly )
+    CreatedBy,
+    CreatedAt,
+    ChangedBy,
+    ChangedAt,
+    LocalLastChangedAt;
+
+  mapping for /eacm/boll
+  {
+    bukrs = bukrs;
+    waerk = waerk;
+    dmbtr = dmbtr;
+    hkont = hkont;
+    mwskz = mwskz;
+    kostl = kostl;
+    sgtxt = sgtxt;
+    CreatedBy = created_by;
+    CreatedAt = created_at;
+    ChangedBy = changed_by;
+    ChangedAt = changed_at;
+    LocalLastChangedAt = local_last_changed_at;
+  }
+
+  create;
+  update;
+  delete;
+
+  draft action Edit;
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Resume;
+  draft determine action Prepare;
+}

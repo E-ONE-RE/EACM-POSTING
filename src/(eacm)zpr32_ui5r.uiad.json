@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "{{appDescription}}",
+    "originalLanguage": "it",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Contabilizzazione Indennità Meritocratica"
+  },
+  "ui5AppDetails": {
+    "appId": "eacm.zpr32"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_82C4E6B72BD6022AAF62488553C3E1C858953188_TM",
+    "semanticObject": "ZEACM_ZPR32",
+    "action": "manage",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_82C4E6B72BD6022AAF62488553C3E1C858953188_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Contabilizzazione Indennità Meritocratica",
+        "subtitle": "ZPR32"
+      }
+    }
+  ]
+}

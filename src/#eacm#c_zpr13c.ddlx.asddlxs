@@ -1,0 +1,63 @@
+@Metadata.layer: #CUSTOMER
+@UI.headerInfo: {
+  typeName: 'Ctrl Area Config',
+  typeNamePlural: 'Ctrl Area Configs'
+}
+annotate entity /EACM/C_Zpr13C with
+{
+ // @UI.facet: [{ id: 'General', type: #IDENTIFICATION_REFERENCE, label: 'Zpr13C', position: 10 }]
+  @UI.facet: [{
+      id: 'General',
+      type: #FIELDGROUP_REFERENCE,
+      label: 'General Data',
+      targetQualifier: 'General',
+      position: 10
+  }]
+
+  @UI: {
+        lineItem: [{ position: 10 }],
+        selectionField: [{ position: 10 }],
+        fieldGroup: [{ qualifier: 'General', position: 10 }]
+      }
+ // @UI: { lineItem: [{ position: 10 }], identification: [{ position: 10 }], selectionField: [{ position: 10 }] }
+  Kokrs;
+
+  @UI: {
+        lineItem: [{ position: 20 }],
+        selectionField: [{ position: 20 }],
+        fieldGroup: [{ qualifier: 'General', position: 20 }]
+      }
+      //  @UI: { lineItem: [{ position: 20 }], identification: [{ position: 20 }], selectionField: [{ position: 20 }] }
+  Vkorg;
+  @UI: {
+        lineItem: [{ position: 30 }],
+        selectionField: [{ position: 30 }],
+        fieldGroup: [{ qualifier: 'General', position: 30 }]
+      }
+  //@UI: { lineItem: [{ position: 30 }], identification: [{ position: 30 }], selectionField: [{ position: 30 }] }
+  Prctr;
+
+  @UI: {
+        lineItem: [{ position: 40 }],
+        selectionField: [{ position: 40 }],
+        fieldGroup: [{ qualifier: 'General', position: 40 }]
+      }
+      //  @UI: { lineItem: [{ position: 40 }], identification: [{ position: 40 }] }
+  Kostl;
+
+  @UI.hidden: true
+  CreatedBy;
+
+  @UI.hidden: true
+  CreatedAt;
+
+  @UI.hidden: true
+  ChangedBy;
+
+  @UI.hidden: true
+  ChangedAt;
+
+  @UI.hidden: true
+  LocalLastChangedAt;
+
+}

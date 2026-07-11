@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "{{appDescription}}",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Tab. patrimonial account commission assignment"
+  },
+  "ui5AppDetails": {
+    "appId": "eacm.zprsp"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_E6D4E253C6D7FEED13E51EA4337E2F5D807FFC12_TM",
+    "semanticObject": "ZEACM_ZPRSP",
+    "action": "manage",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_E6D4E253C6D7FEED13E51EA4337E2F5D807FFC12_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Tab. patrimonial account commission assignment",
+        "subtitle": "ZPRSP"
+      }
+    }
+  ]
+}

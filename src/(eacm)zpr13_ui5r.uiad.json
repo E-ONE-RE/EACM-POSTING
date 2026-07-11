@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "{{appDescription}}",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Table centre of cost -agents-"
+  },
+  "ui5AppDetails": {
+    "appId": "eacm.zpr13"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_A2D98AED942F87DF0F69B234DC722A5DFCEF8AF3_TM",
+    "semanticObject": "ZEACM_ZPR13",
+    "action": "manage",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_A2D98AED942F87DF0F69B234DC722A5DFCEF8AF3_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Table centre of cost -agents-"
+      }
+    }
+  ]
+}

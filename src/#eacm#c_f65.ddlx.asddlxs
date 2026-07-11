@@ -1,0 +1,43 @@
+@Metadata.layer: #CUSTOMER
+@UI.headerInfo: {
+  typeName: 'Accounting Option',
+  typeNamePlural: 'Accounting Options'
+}
+annotate entity /EACM/C_F65 with
+{
+  @UI.facet: [{ id: 'General', type: #IDENTIFICATION_REFERENCE, label: 'F65', position: 10 }]
+
+  @UI: { lineItem: [{ position: 10 }], identification: [{ position: 10 }], selectionField: [{ position: 10 }] }
+  PZuonr;
+
+  @UI: { lineItem: [{ position: 20 }], identification: [{ position: 20 }] }
+  TZuonr;
+
+  @UI: { lineItem: [{ position: 30 }], identification: [{ position: 30 }] }
+  PSgtxt;
+
+  @UI: { lineItem: [{ position: 40 }], identification: [{ position: 40 }] }
+  TSgtxt;
+
+  @UI: { lineItem: [{ position: 50 }], identification: [{ position: 50 }] }
+  ChangeFkdat;
+
+  @UI: { lineItem: [{ position: 60 }], identification: [{ position: 60 }] }
+  ChangeBldat;
+
+  @UI.hidden: true
+  CreatedBy;
+
+  @UI.hidden: true
+  CreatedAt;
+
+  @UI.hidden: true
+  ChangedBy;
+
+  @UI.hidden: true
+  ChangedAt;
+
+  @UI.hidden: true
+  LocalLastChangedAt;
+
+}

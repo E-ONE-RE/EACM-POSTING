@@ -1,0 +1,5 @@
+@EndUserText.label: 'Maint. C_ZPR28'
+define service /EACM/M_ZPR28_SD
+  provider contracts odata_v4_ui {
+  expose /EACM/C_Zpr28 as ZPR28;
+}

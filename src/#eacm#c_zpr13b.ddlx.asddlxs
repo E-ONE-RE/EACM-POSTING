@@ -1,0 +1,58 @@
+@Metadata.layer: #CUSTOMER
+@UI.headerInfo: {
+  typeName: 'Cost Center for Agent B',
+  typeNamePlural: 'Cost Centers for Agents B'
+}
+annotate entity /EACM/C_Zpr13B with
+{
+ // @UI.facet: [{ id: 'General', type: #IDENTIFICATION_REFERENCE, label: 'Zpr13B', position: 10 }]
+  @UI.facet: [{
+      id: 'General',
+      type: #FIELDGROUP_REFERENCE,
+      label: 'General Data',
+      targetQualifier: 'General',
+      position: 10
+  }]
+
+  @UI: {
+        lineItem: [{ position: 10 }],
+        selectionField: [{ position: 10 }],
+        fieldGroup: [{ qualifier: 'General', position: 10 }]
+      }
+
+ // @UI: { lineItem: [{ position: 10 }], identification: [{ position: 10 }], selectionField: [{ position: 10 }] }
+  Zwerks;
+
+  @UI: {
+        lineItem: [{ position: 20 }],
+        selectionField: [{ position: 20 }],
+        fieldGroup: [{ qualifier: 'General', position: 20 }]
+      }
+
+//  @UI: { lineItem: [{ position: 20 }], identification: [{ position: 20 }] }
+  Kostl;
+
+  @UI: {
+        lineItem: [{ position: 30 }],
+        selectionField: [{ position: 30 }],
+        fieldGroup: [{ qualifier: 'General', position: 30 }]
+      }
+//  @UI: { lineItem: [{ position: 30 }], identification: [{ position: 30 }] }
+  Prctr;
+
+  @UI.hidden: true
+  CreatedBy;
+
+  @UI.hidden: true
+  CreatedAt;
+
+  @UI.hidden: true
+  ChangedBy;
+
+  @UI.hidden: true
+  ChangedAt;
+
+  @UI.hidden: true
+  LocalLastChangedAt;
+
+}

@@ -1,0 +1,5 @@
+@EndUserText.label: 'Maint. C_ZPRCFG'
+define service /EACM/M_ZPRCFG_SD
+  provider contracts odata_v4_ui {
+  expose /EACM/C_Zprcfg;
+}

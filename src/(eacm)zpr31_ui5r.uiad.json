@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "{{appDescription}}",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Accounting F.I.S.C."
+  },
+  "ui5AppDetails": {
+    "appId": "eacm.zpr31"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_A23FCF2087CED00A5D30D3C00C522C196A581F18_TM",
+    "semanticObject": "ZEACM_ZPR31",
+    "action": "manage",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_A23FCF2087CED00A5D30D3C00C522C196A581F18_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Accounting F.I.S.C.",
+        "subtitle": "ZPR31"
+      }
+    }
+  ]
+}

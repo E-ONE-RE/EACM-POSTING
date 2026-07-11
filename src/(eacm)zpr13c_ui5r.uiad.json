@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "{{appDescription}}",
+    "originalLanguage": "it",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Tabella Area di Controllo - Area di Vendita - Centro di Profitto"
+  },
+  "ui5AppDetails": {
+    "appId": "eacm.zpr13c"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_915D215A79D8C20BAF2C06D6DE945DBD02DA1B30_TM",
+    "semanticObject": "ZEACM_ZPR13C",
+    "action": "manage",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_915D215A79D8C20BAF2C06D6DE945DBD02DA1B30_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Tabella Area di Controllo - Area di Vendita - Centro di Profitto",
+        "subtitle": "ZPR13C"
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+@Metadata.layer: #CUSTOMER
+@UI.headerInfo: {
+  typeName: 'Exchange Rate Account',
+  typeNamePlural: 'Exchange Rate Accounts'
+}
+annotate entity /EACM/C_Zpr44 with
+{
+  @UI.facet: [{ id: 'General', type: #IDENTIFICATION_REFERENCE, label: 'Zpr44', position: 10 }]
+
+  @UI: { lineItem: [{ position: 10 }], identification: [{ position: 10 }], selectionField: [{ position: 10 }] }
+  Bukrs;
+
+  @UI: { lineItem: [{ position: 20 }], identification: [{ position: 20 }], selectionField: [{ position: 20 }] }
+  Waers;
+
+  @UI: { lineItem: [{ position: 30 }], identification: [{ position: 30 }] }
+  Zcdca;
+
+  @UI: { lineItem: [{ position: 40 }], identification: [{ position: 40 }] }
+  Zcdcp;
+
+  @UI.hidden: true
+  CreatedBy;
+
+  @UI.hidden: true
+  CreatedAt;
+
+  @UI.hidden: true
+  ChangedBy;
+
+  @UI.hidden: true
+  ChangedAt;
+
+  @UI.hidden: true
+  LocalLastChangedAt;
+
+}
