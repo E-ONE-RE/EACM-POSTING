@@ -6,10 +6,10 @@
     <ROLLNAME>/EACM/ZCPEA</ROLLNAME>
     <DDLANGUAGE>E</DDLANGUAGE>
     <DOMNAME>/EACM/SAKNR</DOMNAME>
-    <HEADLEN>25</HEADLEN>
+    <HEADLEN>55</HEADLEN>
     <SCRLEN1>10</SCRLEN1>
-    <SCRLEN2>18</SCRLEN2>
-    <SCRLEN3>20</SCRLEN3>
+    <SCRLEN2>20</SCRLEN2>
+    <SCRLEN3>40</SCRLEN3>
     <DDTEXT>Enasarco/providence account</DDTEXT>
     <REPTEXT>Enas./prov.account</REPTEXT>
     <SCRTEXT_S>Account</SCRTEXT_S>
@@ -25,11 +25,11 @@
    <DD04_TEXTS>
     <item>
      <DDLANGUAGE>I</DDLANGUAGE>
-     <DDTEXT>Conto enasarco/previdenza</DDTEXT>
-     <REPTEXT>Conto enasarco/previdenza</REPTEXT>
+     <DDTEXT>Conto previdenza/Enasarco</DDTEXT>
+     <REPTEXT>Conto Enasarco/previdenza</REPTEXT>
      <SCRTEXT_S>Conto</SCRTEXT_S>
-     <SCRTEXT_M>enasarco</SCRTEXT_M>
-     <SCRTEXT_L>Conto enasarco</SCRTEXT_L>
+     <SCRTEXT_M>Conto Enas./prev.</SCRTEXT_M>
+     <SCRTEXT_L>Conto Enasarco/previdenza</SCRTEXT_L>
     </item>
    </DD04_TEXTS>
   </asx:values>

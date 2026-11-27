@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Annual FIRR posting",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZPR28_SB",
+    "serviceName": "/EACM/M_ZPR28_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "ZPR28",
+    "name": "/EACM/M_ZPR28_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

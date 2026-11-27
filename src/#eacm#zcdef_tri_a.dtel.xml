@@ -6,10 +6,10 @@
     <ROLLNAME>/EACM/ZCDEF_TRI_A</ROLLNAME>
     <DDLANGUAGE>E</DDLANGUAGE>
     <DOMNAME>/EACM/SAKNR</DOMNAME>
-    <HEADLEN>31</HEADLEN>
+    <HEADLEN>55</HEADLEN>
     <SCRLEN1>10</SCRLEN1>
     <SCRLEN2>20</SCRLEN2>
-    <SCRLEN3>31</SCRLEN3>
+    <SCRLEN3>40</SCRLEN3>
     <DDTEXT>Debit account quarterly/monthly</DDTEXT>
     <REPTEXT>Debit account quarterly/monthly</REPTEXT>
     <SCRTEXT_S>D.account</SCRTEXT_S>
@@ -25,11 +25,11 @@
    <DD04_TEXTS>
     <item>
      <DDLANGUAGE>I</DDLANGUAGE>
-     <DDTEXT>Conto/Debito Gestionale autostornante trimestrale/mensile</DDTEXT>
-     <REPTEXT>C/Debito autost. T/M</REPTEXT>
-     <SCRTEXT_S>C/D Aut.TM</SCRTEXT_S>
-     <SCRTEXT_M>C/Deb. autost. T./M.</SCRTEXT_M>
-     <SCRTEXT_L>Conto/Debito autost. trim./m.</SCRTEXT_L>
+     <DDTEXT>Conto addebito trimestrale/mensile</DDTEXT>
+     <REPTEXT>Conto addebito trimestrale/mensile</REPTEXT>
+     <SCRTEXT_S>Conto add.</SCRTEXT_S>
+     <SCRTEXT_M>Conto add. trim./men</SCRTEXT_M>
+     <SCRTEXT_L>Conto addebito trimestrale/mensile</SCRTEXT_L>
     </item>
    </DD04_TEXTS>
   </asx:values>

@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Quarterly FIRR posting",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZPR41_SB",
+    "serviceName": "/EACM/M_ZPR41_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "ZPR41",
+    "name": "/EACM/M_ZPR41_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

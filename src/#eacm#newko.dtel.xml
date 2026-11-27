@@ -6,15 +6,15 @@
     <ROLLNAME>/EACM/NEWKO</ROLLNAME>
     <DDLANGUAGE>E</DDLANGUAGE>
     <DOMNAME>/EACM/KTO17</DOMNAME>
-    <HEADLEN>36</HEADLEN>
+    <HEADLEN>55</HEADLEN>
     <SCRLEN1>10</SCRLEN1>
     <SCRLEN2>20</SCRLEN2>
-    <SCRLEN3>36</SCRLEN3>
+    <SCRLEN3>40</SCRLEN3>
     <DDTEXT>COnto transitorio per Co.Ge speciale</DDTEXT>
-    <REPTEXT>COnto transitorio per Co.Ge speciale</REPTEXT>
-    <SCRTEXT_S>COnto tran</SCRTEXT_S>
-    <SCRTEXT_M>COnto transitorio pe</SCRTEXT_M>
-    <SCRTEXT_L>COnto transitorio per Co.Ge speciale</SCRTEXT_L>
+    <REPTEXT>Conto transitorio per Co.Ge speciale</REPTEXT>
+    <SCRTEXT_S>Conto tran</SCRTEXT_S>
+    <SCRTEXT_M>Conto transitorio pe</SCRTEXT_M>
+    <SCRTEXT_L>Conto transitorio per Co.Ge speciale</SCRTEXT_L>
     <DTELMASTER>E</DTELMASTER>
     <REFKIND>D</REFKIND>
     <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>

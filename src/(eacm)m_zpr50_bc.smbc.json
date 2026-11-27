@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Increment values for FISCM",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZPR50_SB",
+    "serviceName": "/EACM/M_ZPR50_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "ZPR50",
+    "name": "/EACM/M_ZPR50_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

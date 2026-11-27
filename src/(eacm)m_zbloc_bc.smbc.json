@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "eACM - Accrued Lock Code",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZBLOC_SB",
+    "serviceName": "/EACM/M_ZBLOC_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "ZBLOC",
+    "name": "/EACM/M_ZBLOC_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

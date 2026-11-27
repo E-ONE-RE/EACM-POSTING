@@ -1,5 +1,7 @@
 CLASS /eacm/bp_i_zpr32
 DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF /eacm/i_zpr32.
+protected section.
+private section.
 ENDCLASS.
 
 

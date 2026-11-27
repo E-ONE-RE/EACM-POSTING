@@ -1,20 +1,20 @@
 {
   "formatVersion": "2",
   "header": {
-    "description": "{{appDescription}}",
-    "originalLanguage": "it",
+    "description": "Data for the accounting of the stamp in facsimile",
+    "originalLanguage": "en",
     "abapLanguageVersion": "cloudDevelopment"
   },
   "generalInformation": {
     "appType": "ui5",
     "catalogId": "SAP_TC_UI5_REPO_UIAD",
-    "targetMappingTitle": "Dati per la contabilizzazione del bollo su facsimile"
+    "targetMappingTitle": "Data for the accounting of the stamp in facsimile"
   },
   "ui5AppDetails": {
     "appId": "eacm.bolln"
   },
   "navigation": {
-    "targetMappingId": "UI5R_1EC3D25137BA00E75BC21CAA86390F5DBC3176E5_TM",
+    "targetMappingId": "/EACM/BOLLN_UI5R_TM",
     "semanticObject": "ZEACM_BOLLN",
     "action": "manage",
     "desktop": true,
@@ -23,12 +23,13 @@
   },
   "tiles": [
     {
-      "id": "UI5R_1EC3D25137BA00E75BC21CAA86390F5DBC3176E5_AL",
+      "id": "/EACM/BOLLN_UI5R_AL",
       "tileType": "static",
       "isDefault": true,
       "standard": {
-        "title": "Dati per la contabilizzazione del bollo su facsimile",
-        "subtitle": "BOLLN"
+        "title": "Data for the accounting of the stamp in facsimile",
+        "subtitle": "BOLLN",
+        "icon": "sap-icon://person-placeholder"
       }
     }
   ]

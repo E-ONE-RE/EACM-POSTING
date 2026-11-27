@@ -1,5 +1,7 @@
 CLASS /eacm/bp_i_zpr25
 DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF /eacm/i_zpr25.
+protected section.
+private section.
 ENDCLASS.
 
 

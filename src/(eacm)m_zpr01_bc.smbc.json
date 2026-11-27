@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "eACM - Commission Parameters",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZPR01_SB",
+    "serviceName": "/EACM/M_ZPR01_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "ZPR01",
+    "name": "/EACM/M_ZPR01_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

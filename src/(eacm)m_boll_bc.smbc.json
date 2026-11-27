@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Stamp-duty posting data for statement",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_BOLL_1SB",
+    "serviceName": "/EACM/M_BOLL_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "BOLL",
+    "name": "/EACM/M_BOLL_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

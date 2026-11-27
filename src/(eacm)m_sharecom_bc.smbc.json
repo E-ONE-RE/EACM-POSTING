@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "SHARECOM configuration",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_SHARECOM_SB",
+    "serviceName": "/EACM/M_SHARECOM_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "SHARECOM",
+    "name": "/EACM/M_SHARECOM_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Merit payments: percentage shares",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZPR37_SB",
+    "serviceName": "/EACM/M_ZPR37_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "ZPR37",
+    "name": "/EACM/M_ZPR37_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

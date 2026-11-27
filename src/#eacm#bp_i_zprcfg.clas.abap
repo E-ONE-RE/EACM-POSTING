@@ -1,4 +1,6 @@
 CLASS /eacm/bp_i_zprcfg DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF /eacm/i_zprcfg.
+protected section.
+private section.
 ENDCLASS.
 
 

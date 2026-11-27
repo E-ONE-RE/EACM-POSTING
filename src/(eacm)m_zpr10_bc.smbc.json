@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "eACM - Credit Note Doc Types",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZPR10_SB",
+    "serviceName": "/EACM/M_ZPR10_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "ZPR10",
+    "name": "/EACM/M_ZPR10_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

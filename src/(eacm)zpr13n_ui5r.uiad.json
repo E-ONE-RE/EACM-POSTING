@@ -2,19 +2,19 @@
   "formatVersion": "2",
   "header": {
     "description": "{{appDescription}}",
-    "originalLanguage": "it",
+    "originalLanguage": "en",
     "abapLanguageVersion": "cloudDevelopment"
   },
   "generalInformation": {
     "appType": "ui5",
     "catalogId": "SAP_TC_UI5_REPO_UIAD",
-    "targetMappingTitle": "Tabella centri di costo -agenti-"
+    "targetMappingTitle": "Table centre of cost -agents-"
   },
   "ui5AppDetails": {
     "appId": "eacm.zpr13n"
   },
   "navigation": {
-    "targetMappingId": "UI5R_294F8727B1DB26F29B644B10C37169E9CE84B66C_TM",
+    "targetMappingId": "/EACM/ZPR13N_UI5R_TM",
     "semanticObject": "ZEACM_ZPR13N",
     "action": "manage",
     "desktop": true,
@@ -23,12 +23,11 @@
   },
   "tiles": [
     {
-      "id": "UI5R_294F8727B1DB26F29B644B10C37169E9CE84B66C_AL",
+      "id": "/EACM/ZPR13N_UI5R_AL",
       "tileType": "static",
       "isDefault": true,
       "standard": {
-        "title": "Tabella centri di costo -agenti-",
-        "subtitle": "ZPR13N"
+        "title": "Table centre of cost -agents-"
       }
     }
   ]

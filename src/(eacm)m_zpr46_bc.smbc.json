@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Benefit accounts",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZPR46_SB",
+    "serviceName": "/EACM/M_ZPR46_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "ZPR46",
+    "name": "/EACM/M_ZPR46_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

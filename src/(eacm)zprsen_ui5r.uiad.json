@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "{{appDescription}}",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Tab. accounts of commission assignment cost"
+  },
+  "ui5AppDetails": {
+    "appId": "eacm.zprse"
+  },
+  "navigation": {
+    "targetMappingId": "/EACM/ZPRSEN_UI5R_TM",
+    "semanticObject": "ZEACM_ZPRSE",
+    "action": "manage",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "/EACM/ZPRSEN_UI5R_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Tab. accounts of commission assignment cost"
+      }
+    }
+  ]
+}

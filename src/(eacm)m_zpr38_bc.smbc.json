@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Non-compete agreement indemnity",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZPR38_SB",
+    "serviceName": "/EACM/M_ZPR38_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "ZPR38",
+    "name": "/EACM/M_ZPR38_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

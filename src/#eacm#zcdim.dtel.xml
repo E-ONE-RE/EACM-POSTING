@@ -6,10 +6,10 @@
     <ROLLNAME>/EACM/ZCDIM</ROLLNAME>
     <DDLANGUAGE>E</DDLANGUAGE>
     <DOMNAME>/EACM/SAKNR</DOMNAME>
-    <HEADLEN>20</HEADLEN>
+    <HEADLEN>55</HEADLEN>
     <SCRLEN1>10</SCRLEN1>
     <SCRLEN2>20</SCRLEN2>
-    <SCRLEN3>20</SCRLEN3>
+    <SCRLEN3>40</SCRLEN3>
     <DDTEXT>Debit account/Ndemnity</DDTEXT>
     <REPTEXT>Debit acc./Ndemnity</REPTEXT>
     <SCRTEXT_S>Debit acc.</SCRTEXT_S>
@@ -25,11 +25,11 @@
    <DD04_TEXTS>
     <item>
      <DDLANGUAGE>I</DDLANGUAGE>
-     <DDTEXT>Conto debito/Ind.Meritocratica</DDTEXT>
-     <REPTEXT>Conto debito/Ind.Mer</REPTEXT>
-     <SCRTEXT_S>C/Debito</SCRTEXT_S>
-     <SCRTEXT_M>Con. debito/Ind.Mer.</SCRTEXT_M>
-     <SCRTEXT_L>Conto debito/Ind.Mer</SCRTEXT_L>
+     <DDTEXT>Conto addebito/Indennità</DDTEXT>
+     <REPTEXT>Conto addebito/Indennità</REPTEXT>
+     <SCRTEXT_S>Conto add.</SCRTEXT_S>
+     <SCRTEXT_M>Conto add./Indennità</SCRTEXT_M>
+     <SCRTEXT_L>Conto addebito/Indennità</SCRTEXT_L>
     </item>
    </DD04_TEXTS>
   </asx:values>

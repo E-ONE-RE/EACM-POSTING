@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Special G/L indicator codes table",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZTCPR03_SB",
+    "serviceName": "/EACM/M_ZTCPR03_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "xEACMxC_ZTCPR03000",
+    "name": "/EACM/M_ZTCPR03_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

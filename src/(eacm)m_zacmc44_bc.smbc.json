@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "ZACMC44 configuration",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZACMC44_SB",
+    "serviceName": "/EACM/M_ZACMC44_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "ZACMC44",
+    "name": "/EACM/M_ZACMC44_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

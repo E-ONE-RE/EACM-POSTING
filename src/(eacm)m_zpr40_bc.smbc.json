@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Reduction percentage for non-compete agreement",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZPR40_SB",
+    "serviceName": "/EACM/M_ZPR40_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "ZPR40",
+    "name": "/EACM/M_ZPR40_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

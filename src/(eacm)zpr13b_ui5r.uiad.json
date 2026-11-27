@@ -1,21 +1,21 @@
 {
   "formatVersion": "2",
   "header": {
-    "description": "{{appDescription}}",
-    "originalLanguage": "it",
+    "description": "ZPR13B",
+    "originalLanguage": "en",
     "abapLanguageVersion": "cloudDevelopment"
   },
   "generalInformation": {
     "appType": "ui5",
     "catalogId": "SAP_TC_UI5_REPO_UIAD",
-    "targetMappingTitle": "Tabelle Macro Sito - CdC - Pc"
+    "targetMappingTitle": "Table Macro Site - CdC - Pc"
   },
   "ui5AppDetails": {
     "appId": "eacm.zpr13b"
   },
   "navigation": {
-    "targetMappingId": "UI5R_EE7A4F12B8B0552A8B43370B9230C0D1E6FC91FF_TM",
-    "semanticObject": "ZEACM_ZPR13B",
+    "targetMappingId": "/EACM/ZPR13B_UI5R_TM",
+    "semanticObject": "EACM_ZPR13B",
     "action": "manage",
     "desktop": true,
     "tablet": true,
@@ -23,12 +23,13 @@
   },
   "tiles": [
     {
-      "id": "UI5R_EE7A4F12B8B0552A8B43370B9230C0D1E6FC91FF_AL",
+      "id": "/EACM/ZPR13B_UI5R_AL",
       "tileType": "static",
       "isDefault": true,
       "standard": {
-        "title": "Tabelle Macro Sito - CdC - Pc",
-        "subtitle": "ZPR13B"
+        "title": "Table Macro Site - CdC - Pc",
+        "subtitle": "ZPR13B",
+        "icon": "sap-icon://table-chart"
       }
     }
   ]

@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "ISTAT revaluation indices",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_TBISTAT_SB",
+    "serviceName": "/EACM/M_TBISTAT_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "TBISTAT",
+    "name": "/EACM/M_TBISTAT_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

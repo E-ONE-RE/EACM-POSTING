@@ -25,11 +25,11 @@
    <DD04_TEXTS>
     <item>
      <DDLANGUAGE>I</DDLANGUAGE>
-     <DDTEXT>Cambio in data della provvigione ZPRIM-ZIMPRVSF</DDTEXT>
-     <REPTEXT>Cambio in data provvigione</REPTEXT>
-     <SCRTEXT_S>Cambio prv</SCRTEXT_S>
-     <SCRTEXT_M>Cambio dt provv.</SCRTEXT_M>
-     <SCRTEXT_L>Cambio in data provvigione</SCRTEXT_L>
+     <DDTEXT>Cambio alla data della provvigione ZPRIM-ZIMPRVSF</DDTEXT>
+     <REPTEXT>Cambio provvigione</REPTEXT>
+     <SCRTEXT_S>Camb.provv</SCRTEXT_S>
+     <SCRTEXT_M>Cambio provvigione</SCRTEXT_M>
+     <SCRTEXT_L>Cambio provvigione</SCRTEXT_L>
     </item>
    </DD04_TEXTS>
   </asx:values>

@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Mandate scope parameterization table",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZAMBT_SB",
+    "serviceName": "/EACM/M_ZAMBT_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "ZAMBT",
+    "name": "/EACM/M_ZAMBT_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

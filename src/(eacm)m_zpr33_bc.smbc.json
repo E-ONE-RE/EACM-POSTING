@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Applicable percentages for meritocratic allowance",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZPR33_SB",
+    "serviceName": "/EACM/M_ZPR33_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "ZPR33",
+    "name": "/EACM/M_ZPR33_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

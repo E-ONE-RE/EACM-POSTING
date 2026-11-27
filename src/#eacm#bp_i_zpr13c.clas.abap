@@ -1,5 +1,7 @@
 CLASS /eacm/bp_i_zpr13c
 DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF /eacm/i_zpr13c.
+protected section.
+private section.
 ENDCLASS.
 
 

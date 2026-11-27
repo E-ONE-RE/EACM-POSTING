@@ -6,10 +6,10 @@
     <ROLLNAME>/EACM/ZFRATT</ROLLNAME>
     <DDLANGUAGE>E</DDLANGUAGE>
     <DOMNAME>CHAR01</DOMNAME>
-    <HEADLEN>26</HEADLEN>
+    <HEADLEN>55</HEADLEN>
     <SCRLEN1>10</SCRLEN1>
-    <SCRLEN2>19</SCRLEN2>
-    <SCRLEN3>26</SCRLEN3>
+    <SCRLEN2>20</SCRLEN2>
+    <SCRLEN3>40</SCRLEN3>
     <DDTEXT>Set up attribution/text</DDTEXT>
     <REPTEXT>Set up attribution/text</REPTEXT>
     <SCRTEXT_S>Atrr./Text</SCRTEXT_S>
@@ -25,11 +25,11 @@
    <DD04_TEXTS>
     <item>
      <DDLANGUAGE>I</DDLANGUAGE>
-     <DDTEXT>Formattazione attribuzione</DDTEXT>
-     <REPTEXT>Formattazione attribuzione</REPTEXT>
-     <SCRTEXT_S>Form.Attr.</SCRTEXT_S>
-     <SCRTEXT_M>Form. Attribuzione</SCRTEXT_M>
-     <SCRTEXT_L>Formattazione attribuzione</SCRTEXT_L>
+     <DDTEXT>Configurazione attribuzione/testo</DDTEXT>
+     <REPTEXT>Configurazione attribuzione/testo</REPTEXT>
+     <SCRTEXT_S>Attr./Test</SCRTEXT_S>
+     <SCRTEXT_M>Config. attr./testo</SCRTEXT_M>
+     <SCRTEXT_L>Configurazione attribuzione/testo</SCRTEXT_L>
     </item>
    </DD04_TEXTS>
   </asx:values>

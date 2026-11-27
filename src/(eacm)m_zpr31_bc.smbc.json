@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "FISC posting",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZPR31_SB",
+    "serviceName": "/EACM/M_ZPR31_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "ZPR31",
+    "name": "/EACM/M_ZPR31_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

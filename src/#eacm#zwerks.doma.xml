@@ -10,16 +10,8 @@
     <OUTPUTLEN>000002</OUTPUTLEN>
     <ENTITYTAB>/EACM/MD_WERKS</ENTITYTAB>
     <DDTEXT>Macro Site</DDTEXT>
+    <DOMMASTER>E</DOMMASTER>
    </DD01V>
-   <I18N_LANGS>
-    <LANGU>I</LANGU>
-   </I18N_LANGS>
-   <DD01_TEXTS>
-    <item>
-     <DDLANGUAGE>I</DDLANGUAGE>
-     <DDTEXT>Macro Site</DDTEXT>
-    </item>
-   </DD01_TEXTS>
   </asx:values>
  </asx:abap>
 </abapGit>

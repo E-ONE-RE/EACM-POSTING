@@ -1,20 +1,20 @@
 {
   "formatVersion": "2",
   "header": {
-    "description": "{{appDescription}}",
+    "description": "Contabilizzazione trimestrale F.I.R.R.",
     "originalLanguage": "it",
     "abapLanguageVersion": "cloudDevelopment"
   },
   "generalInformation": {
     "appType": "ui5",
     "catalogId": "SAP_TC_UI5_REPO_UIAD",
-    "targetMappingTitle": "Contabilizzazione Trimestrale F.I.R.R."
+    "targetMappingTitle": "Contabilizzazione trimestrale F.I.R.R."
   },
   "ui5AppDetails": {
     "appId": "eacm.zpr41"
   },
   "navigation": {
-    "targetMappingId": "UI5R_80A7EDF66A5E31036D44856918B6413E1CC03B24_TM",
+    "targetMappingId": "/EACM/ZPR41_UI5R_TM",
     "semanticObject": "ZEACM_ZPR41",
     "action": "manage",
     "desktop": true,
@@ -23,12 +23,13 @@
   },
   "tiles": [
     {
-      "id": "UI5R_80A7EDF66A5E31036D44856918B6413E1CC03B24_AL",
+      "id": "/EACM/ZPR41_UI5R_AL",
       "tileType": "static",
       "isDefault": true,
       "standard": {
-        "title": "Contabilizzazione Trimestrale F.I.R.R.",
-        "subtitle": "ZPR41"
+        "title": "Contabilizzazione trimestrale F.I.R.R.",
+        "subtitle": "ZPR41",
+        "icon": "sap-icon://person-placeholder"
       }
     }
   ]

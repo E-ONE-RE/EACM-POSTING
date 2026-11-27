@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Contribution percentage table",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZPR22_SB",
+    "serviceName": "/EACM/M_ZPR22_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "ZPR22",
+    "name": "/EACM/M_ZPR22_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

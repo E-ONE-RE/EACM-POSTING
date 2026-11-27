@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Statement periodicity table",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZPR06_SB",
+    "serviceName": "/EACM/M_ZPR06_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "ZPR06",
+    "name": "/EACM/M_ZPR06_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "eACM - Commission Classification",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZPR08_SB",
+    "serviceName": "/EACM/M_ZPR08_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "ZPR08",
+    "name": "/EACM/M_ZPR08_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

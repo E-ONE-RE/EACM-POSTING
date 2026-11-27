@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Cost-center table for agents",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZPR13_1SB",
+    "serviceName": "/EACM/M_ZPR13_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "ZPR13",
+    "name": "/EACM/M_ZPR13_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

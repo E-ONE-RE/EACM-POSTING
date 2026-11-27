@@ -1,7 +1,7 @@
 {
   "formatVersion": "2",
   "header": {
-    "description": "{{appDescription}}",
+    "description": "Annual accounting F.I.R.R.",
     "originalLanguage": "en",
     "abapLanguageVersion": "cloudDevelopment"
   },
@@ -14,7 +14,7 @@
     "appId": "eacm.zpr28"
   },
   "navigation": {
-    "targetMappingId": "UI5R_5B2758B62ABDCE47FF0276A18002C5E9EFEB62C6_TM",
+    "targetMappingId": "/EACM/ZPR28_UI5R_TM",
     "semanticObject": "ZEACM_ZPR28",
     "action": "manage",
     "desktop": true,
@@ -23,12 +23,13 @@
   },
   "tiles": [
     {
-      "id": "UI5R_5B2758B62ABDCE47FF0276A18002C5E9EFEB62C6_AL",
+      "id": "/EACM/ZPR28_UI5R_AL",
       "tileType": "static",
       "isDefault": true,
       "standard": {
         "title": "Annual accounting F.I.R.R.",
-        "subtitle": "ZPR28"
+        "subtitle": "ZPR28",
+        "icon": "sap-icon://person-placeholder"
       }
     }
   ]

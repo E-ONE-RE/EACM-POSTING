@@ -16,6 +16,9 @@ authorization master ( global )
     ChangedAt,
     LocalLastChangedAt;
 
+  field ( mandatory : create ) bukrs;
+  field ( readonly : update ) bukrs, ztpag;
+
   mapping for /eacm/zpr32
   {
     Bukrs = bukrs;

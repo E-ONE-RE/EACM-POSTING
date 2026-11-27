@@ -1,7 +1,7 @@
 {
   "formatVersion": "2",
   "header": {
-    "description": "{{appDescription}}",
+    "description": "Contabilizzazione fondo di garanzia",
     "originalLanguage": "it",
     "abapLanguageVersion": "cloudDevelopment"
   },
@@ -14,7 +14,7 @@
     "appId": "eacm.zprcfg"
   },
   "navigation": {
-    "targetMappingId": "UI5R_783B6C30C230D2185763EF595464D08C69767C26_TM",
+    "targetMappingId": "/EACM/ZPRCFG_UI5R_TM",
     "semanticObject": "ZEACM_ZPRCFG",
     "action": "manage",
     "desktop": true,
@@ -23,12 +23,13 @@
   },
   "tiles": [
     {
-      "id": "UI5R_783B6C30C230D2185763EF595464D08C69767C26_AL",
+      "id": "/EACM/ZPRCFG_UI5R_AL",
       "tileType": "static",
       "isDefault": true,
       "standard": {
         "title": "Contabilizzazione fondo di garanzia",
-        "subtitle": "ZPRCFG"
+        "subtitle": "ZPRCFG",
+        "icon": "sap-icon://person-placeholder"
       }
     }
   ]

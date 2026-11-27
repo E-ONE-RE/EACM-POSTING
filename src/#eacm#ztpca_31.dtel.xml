@@ -6,9 +6,9 @@
     <ROLLNAME>/EACM/ZTPCA_31</ROLLNAME>
     <DDLANGUAGE>E</DDLANGUAGE>
     <DOMNAME>/EACM/ZTPCA_31</DOMNAME>
-    <HEADLEN>09</HEADLEN>
+    <HEADLEN>55</HEADLEN>
     <SCRLEN1>10</SCRLEN1>
-    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN2>20</SCRLEN2>
     <SCRLEN3>40</SCRLEN3>
     <DDTEXT>F.I.S.C. - Type of calculation and accounting - 1,3,5</DDTEXT>
     <REPTEXT>FISC Calc</REPTEXT>
@@ -25,11 +25,11 @@
    <DD04_TEXTS>
     <item>
      <DDLANGUAGE>I</DDLANGUAGE>
-     <DDTEXT>F.I.S.C. - Tipo di calcolo e contabilizzazione - 1,3,5</DDTEXT>
-     <REPTEXT>FISC Calc</REPTEXT>
+     <DDTEXT>F.I.S.C. - Tipo calcolo e contabilizz. - 1,3,5</DDTEXT>
+     <REPTEXT>FISC - Tipo calcolo e contabilizzazione</REPTEXT>
      <SCRTEXT_S>FISC 1,3,5</SCRTEXT_S>
-     <SCRTEXT_M>FISC Calc</SCRTEXT_M>
-     <SCRTEXT_L>FISC - Tipo calcolo e contabilizzazione</SCRTEXT_L>
+     <SCRTEXT_M>Calcolo FISC</SCRTEXT_M>
+     <SCRTEXT_L>FISC - Tipo calcolo e contabilizz.</SCRTEXT_L>
     </item>
    </DD04_TEXTS>
   </asx:values>

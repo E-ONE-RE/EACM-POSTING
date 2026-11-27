@@ -1,20 +1,20 @@
 {
   "formatVersion": "2",
   "header": {
-    "description": "{{appDescription}}",
-    "originalLanguage": "en",
+    "description": "Contabilizzazione F.I.S.C.",
+    "originalLanguage": "it",
     "abapLanguageVersion": "cloudDevelopment"
   },
   "generalInformation": {
     "appType": "ui5",
     "catalogId": "SAP_TC_UI5_REPO_UIAD",
-    "targetMappingTitle": "Accounting F.I.S.C."
+    "targetMappingTitle": "Contabilizzazione F.I.S.C."
   },
   "ui5AppDetails": {
     "appId": "eacm.zpr31"
   },
   "navigation": {
-    "targetMappingId": "UI5R_A23FCF2087CED00A5D30D3C00C522C196A581F18_TM",
+    "targetMappingId": "/EACM/ZPR31_UI5R_TM",
     "semanticObject": "ZEACM_ZPR31",
     "action": "manage",
     "desktop": true,
@@ -23,12 +23,13 @@
   },
   "tiles": [
     {
-      "id": "UI5R_A23FCF2087CED00A5D30D3C00C522C196A581F18_AL",
+      "id": "/EACM/ZPR31_UI5R_AL",
       "tileType": "static",
       "isDefault": true,
       "standard": {
-        "title": "Accounting F.I.S.C.",
-        "subtitle": "ZPR31"
+        "title": "Contabilizzazione F.I.S.C.",
+        "subtitle": "ZPR31",
+        "icon": "sap-icon://person-placeholder"
       }
     }
   ]

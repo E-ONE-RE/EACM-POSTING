@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Meritocratic allowance: seniority/time intervals",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_TBLAPSE_SB",
+    "serviceName": "/EACM/M_TBLAPSE_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "TBLAPSE",
+    "name": "/EACM/M_TBLAPSE_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

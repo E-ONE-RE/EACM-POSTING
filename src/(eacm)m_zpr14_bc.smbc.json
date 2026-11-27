@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Agent VAT exclusion table",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZPR14_SB",
+    "serviceName": "/EACM/M_ZPR14_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "ZPR14",
+    "name": "/EACM/M_ZPR14_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

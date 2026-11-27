@@ -1,5 +1,9 @@
 CLASS /eacm/bp_i_zpr44_new DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF /eacm/i_zpr44.
+protected section.
+private section.
 ENDCLASS.
 
-CLASS /eacm/bp_i_zpr44_new IMPLEMENTATION.
+
+
+CLASS /EACM/BP_I_ZPR44_NEW IMPLEMENTATION.
 ENDCLASS.

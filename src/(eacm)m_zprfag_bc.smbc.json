@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Agency Cost Contribution - FONDS A",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZPRFAG_SB",
+    "serviceName": "/EACM/M_ZPRFAG_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "ZPRFAG",
+    "name": "/EACM/M_ZPRFAG_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

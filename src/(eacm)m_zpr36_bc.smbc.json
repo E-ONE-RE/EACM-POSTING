@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Meritocratic allowance: seniority/time intervals",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZPR36_SB",
+    "serviceName": "/EACM/M_ZPR36_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "ZPR36",
+    "name": "/EACM/M_ZPR36_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

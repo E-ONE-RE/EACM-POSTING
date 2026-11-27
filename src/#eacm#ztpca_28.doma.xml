@@ -10,6 +10,7 @@
     <OUTPUTLEN>000001</OUTPUTLEN>
     <VALEXI>X</VALEXI>
     <DDTEXT>Firr - Type calculation and accounting - 1,3,5</DDTEXT>
+    <DOMMASTER>E</DOMMASTER>
    </DD01V>
    <DD07V_TAB>
     <DD07V>
@@ -34,35 +35,6 @@
      <DDTEXT>No automatic deletion quarterly/monthly and Co.Ge. annual</DDTEXT>
     </DD07V>
    </DD07V_TAB>
-   <I18N_LANGS>
-    <LANGU>I</LANGU>
-   </I18N_LANGS>
-   <DD01_TEXTS>
-    <item>
-     <DDLANGUAGE>I</DDLANGUAGE>
-     <DDTEXT>Firr - Tipo di calcolo e contabilizzazione - 1,3,5</DDTEXT>
-    </item>
-   </DD01_TEXTS>
-   <DD07_TEXTS>
-    <item>
-     <VALPOS>0001</VALPOS>
-     <DDLANGUAGE>I</DDLANGUAGE>
-     <DOMVALUE_L>1</DOMVALUE_L>
-     <DDTEXT>Co.Ge. gestione annuale</DDTEXT>
-    </item>
-    <item>
-     <VALPOS>0002</VALPOS>
-     <DDLANGUAGE>I</DDLANGUAGE>
-     <DOMVALUE_L>3</DOMVALUE_L>
-     <DDTEXT>Gestionale autostornante gestione annuale</DDTEXT>
-    </item>
-    <item>
-     <VALPOS>0003</VALPOS>
-     <DDLANGUAGE>I</DDLANGUAGE>
-     <DOMVALUE_L>5</DOMVALUE_L>
-     <DDTEXT>Gestionale non autostornante trim./mensile e Co.Ge. annuale</DDTEXT>
-    </item>
-   </DD07_TEXTS>
   </asx:values>
  </asx:abap>
 </abapGit>

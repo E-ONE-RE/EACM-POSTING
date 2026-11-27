@@ -9,7 +9,7 @@
     <CLIDEP>X</CLIDEP>
     <DDTEXT>Controlling Area - Sales Org - Profit Center table</DDTEXT>
     <MASTERLANG>E</MASTERLANG>
-    <CONTFLAG>C</CONTFLAG>
+    <CONTFLAG>A</CONTFLAG>
     <EXCLASS>1</EXCLASS>
    </DD02V>
    <DD09L>
@@ -97,7 +97,7 @@
    <TABL_EXTRAS>
     <TDDAT>
      <TABNAME>/EACM/ZPR13_C</TABNAME>
-     <CCLASS>CUS_DEV_SUP_RO</CCLASS>
+     <CCLASS>CUS_DEV_SUP_DA</CCLASS>
     </TDDAT>
    </TABL_EXTRAS>
   </asx:values>

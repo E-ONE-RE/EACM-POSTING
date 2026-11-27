@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Agency Cost Contribution - Yearly history",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZPRFGAR_SB",
+    "serviceName": "/EACM/M_ZPRFGAR_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "ZPRFGAR",
+    "name": "/EACM/M_ZPRFGAR_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

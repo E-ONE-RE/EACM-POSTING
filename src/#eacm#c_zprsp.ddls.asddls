@@ -1,4 +1,4 @@
-@EndUserText.label: 'Accrual balance-sheet accounts for commissions'
+@EndUserText.label: 'Accrual balance-sheet accounts for comm.'
 @AccessControl.authorizationCheck: #NOT_REQUIRED
 @Metadata.allowExtensions: true
 define root view entity /EACM/C_Zprsp

@@ -1,5 +1,5 @@
 @AbapCatalog.viewEnhancementCategory: [#NONE]
-@EndUserText.label: 'Accrual balance-sheet accounts for commissions'
+@EndUserText.label: 'Accrual balance-sheet accounts for comm.'
 @AccessControl.authorizationCheck: #NOT_REQUIRED
 define root view entity /EACM/I_Zprsp
   as select from /eacm/zprsp

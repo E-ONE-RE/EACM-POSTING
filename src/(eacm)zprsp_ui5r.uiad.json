@@ -1,20 +1,20 @@
 {
   "formatVersion": "2",
   "header": {
-    "description": "{{appDescription}}",
-    "originalLanguage": "en",
+    "description": "Tab. cessione di commissione patrimoniale del conto",
+    "originalLanguage": "it",
     "abapLanguageVersion": "cloudDevelopment"
   },
   "generalInformation": {
     "appType": "ui5",
     "catalogId": "SAP_TC_UI5_REPO_UIAD",
-    "targetMappingTitle": "Tab. patrimonial account commission assignment"
+    "targetMappingTitle": "Tab. cessione di commissione patrimoniale del conto"
   },
   "ui5AppDetails": {
     "appId": "eacm.zprsp"
   },
   "navigation": {
-    "targetMappingId": "UI5R_E6D4E253C6D7FEED13E51EA4337E2F5D807FFC12_TM",
+    "targetMappingId": "/EACM/ZPRSP_UI5R_TM",
     "semanticObject": "ZEACM_ZPRSP",
     "action": "manage",
     "desktop": true,
@@ -23,12 +23,13 @@
   },
   "tiles": [
     {
-      "id": "UI5R_E6D4E253C6D7FEED13E51EA4337E2F5D807FFC12_AL",
+      "id": "/EACM/ZPRSP_UI5R_AL",
       "tileType": "static",
       "isDefault": true,
       "standard": {
-        "title": "Tab. patrimonial account commission assignment",
-        "subtitle": "ZPRSP"
+        "title": "Tab. cessione di commissione patrimoniale del conto",
+        "subtitle": "ZPRSP",
+        "icon": "sap-icon://person-placeholder"
       }
     }
   ]

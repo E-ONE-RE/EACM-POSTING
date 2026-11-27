@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Enasarco posting table",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZPR25_1SB",
+    "serviceName": "/EACM/M_ZPR25_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "ZPR25",
+    "name": "/EACM/M_ZPR25_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

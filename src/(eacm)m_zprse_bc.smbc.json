@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Accrual cost accounts for commissions",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZPRSE_SB",
+    "serviceName": "/EACM/M_ZPRSE_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "ZPRSE",
+    "name": "/EACM/M_ZPRSE_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

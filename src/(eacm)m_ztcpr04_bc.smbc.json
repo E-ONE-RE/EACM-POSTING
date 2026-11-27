@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Document type / processing type table",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZTCPR04_SB",
+    "serviceName": "/EACM/M_ZTCPR04_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "xEACMxC_ZTCPR04000",
+    "name": "/EACM/M_ZTCPR04_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

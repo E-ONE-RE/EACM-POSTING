@@ -10,27 +10,30 @@ lock master total etag ChangedAt
 authorization master ( global )
 {
   field ( readonly )
-    CreatedBy,
-    CreatedAt,
-    ChangedBy,
-    ChangedAt,
-    LocalLastChangedAt;
+  CreatedBy,
+  CreatedAt,
+  ChangedBy,
+  ChangedAt,
+  LocalLastChangedAt;
+
+  field ( mandatory : create ) Bukrs;
+  field ( readonly : update ) Bukrs;
 
   mapping for /eacm/boll
-  {
-    bukrs = bukrs;
-    waerk = waerk;
-    dmbtr = dmbtr;
-    hkont = hkont;
-    mwskz = mwskz;
-    kostl = kostl;
-    sgtxt = sgtxt;
-    CreatedBy = created_by;
-    CreatedAt = created_at;
-    ChangedBy = changed_by;
-    ChangedAt = changed_at;
-    LocalLastChangedAt = local_last_changed_at;
-  }
+    {
+      bukrs              = bukrs;
+      waerk              = waerk;
+      dmbtr              = dmbtr;
+      hkont              = hkont;
+      mwskz              = mwskz;
+      kostl              = kostl;
+      sgtxt              = sgtxt;
+      CreatedBy          = created_by;
+      CreatedAt          = created_at;
+      ChangedBy          = changed_by;
+      ChangedAt          = changed_at;
+      LocalLastChangedAt = local_last_changed_at;
+    }
 
   create;
   update;

@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Enasarco processing table",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZPR23_SB",
+    "serviceName": "/EACM/M_ZPR23_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "ZPR23",
+    "name": "/EACM/M_ZPR23_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

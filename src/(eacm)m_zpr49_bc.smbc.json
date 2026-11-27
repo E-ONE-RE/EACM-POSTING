@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "eACM - Enasarco Exemption",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZPR49_SB",
+    "serviceName": "/EACM/M_ZPR49_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "ZPR49",
+    "name": "/EACM/M_ZPR49_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

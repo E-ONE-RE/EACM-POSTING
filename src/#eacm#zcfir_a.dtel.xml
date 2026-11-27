@@ -6,10 +6,10 @@
     <ROLLNAME>/EACM/ZCFIR_A</ROLLNAME>
     <DDLANGUAGE>E</DDLANGUAGE>
     <DOMNAME>/EACM/SAKNR</DOMNAME>
-    <HEADLEN>21</HEADLEN>
+    <HEADLEN>55</HEADLEN>
     <SCRLEN1>10</SCRLEN1>
     <SCRLEN2>20</SCRLEN2>
-    <SCRLEN3>30</SCRLEN3>
+    <SCRLEN3>40</SCRLEN3>
     <DDTEXT>Cost center F.I.R.R.</DDTEXT>
     <REPTEXT>Cost center F.I.R.R.</REPTEXT>
     <SCRTEXT_S>Cost cent.</SCRTEXT_S>
@@ -25,11 +25,11 @@
    <DD04_TEXTS>
     <item>
      <DDLANGUAGE>I</DDLANGUAGE>
-     <DDTEXT>Conto/Costo Gestionale autostornante annuale</DDTEXT>
-     <REPTEXT>C/Costo autost. Ann.</REPTEXT>
-     <SCRTEXT_S>C/C Aut.A</SCRTEXT_S>
-     <SCRTEXT_M>C/Cos. autost. Ann.</SCRTEXT_M>
-     <SCRTEXT_L>Conto/Costo autost. annuale</SCRTEXT_L>
+     <DDTEXT>Centro di costo F.I.R.R.</DDTEXT>
+     <REPTEXT>Centro di costo F.I.R.R.</REPTEXT>
+     <SCRTEXT_S>CdC FIRR</SCRTEXT_S>
+     <SCRTEXT_M>Centro costo FIRR</SCRTEXT_M>
+     <SCRTEXT_L>Centro di costo F.I.R.R.</SCRTEXT_L>
     </item>
    </DD04_TEXTS>
   </asx:values>

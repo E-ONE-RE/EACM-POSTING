@@ -1,20 +1,20 @@
 {
   "formatVersion": "2",
   "header": {
-    "description": "{{appDescription}}",
+    "description": "Attribuzione valore",
     "originalLanguage": "it",
     "abapLanguageVersion": "cloudDevelopment"
   },
   "generalInformation": {
     "appType": "ui5",
     "catalogId": "SAP_TC_UI5_REPO_UIAD",
-    "targetMappingTitle": "Valorizzazione attribuzione"
+    "targetMappingTitle": "Attribuzione valore"
   },
   "ui5AppDetails": {
     "appId": "eacm.zpr43"
   },
   "navigation": {
-    "targetMappingId": "UI5R_481F4E0414C7762DBD5C7B9E9B2AA79D55E7B89C_TM",
+    "targetMappingId": "/EACM/ZPR43_UI5R_TM",
     "semanticObject": "ZEACM_ZPR43",
     "action": "manage",
     "desktop": true,
@@ -23,12 +23,13 @@
   },
   "tiles": [
     {
-      "id": "UI5R_481F4E0414C7762DBD5C7B9E9B2AA79D55E7B89C_AL",
+      "id": "/EACM/ZPR43_UI5R_AL",
       "tileType": "static",
       "isDefault": true,
       "standard": {
-        "title": "Valorizzazione attribuzione",
-        "subtitle": "ZPR43"
+        "title": "Attribuzione valore",
+        "subtitle": "ZPR43",
+        "icon": "sap-icon://person-placeholder"
       }
     }
   ]

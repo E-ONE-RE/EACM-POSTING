@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "eACM - Commercial Document Sign",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZPR48_SB",
+    "serviceName": "/EACM/M_ZPR48_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "ZPR48",
+    "name": "/EACM/M_ZPR48_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

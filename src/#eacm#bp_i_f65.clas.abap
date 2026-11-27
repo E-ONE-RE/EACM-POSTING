@@ -1,5 +1,9 @@
 CLASS /eacm/bp_i_f65 DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF /eacm/i_f65.
+protected section.
+private section.
 ENDCLASS.
 
-CLASS /eacm/bp_i_f65 IMPLEMENTATION.
+
+
+CLASS /EACM/BP_I_F65 IMPLEMENTATION.
 ENDCLASS.

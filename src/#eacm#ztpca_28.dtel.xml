@@ -6,9 +6,9 @@
     <ROLLNAME>/EACM/ZTPCA_28</ROLLNAME>
     <DDLANGUAGE>E</DDLANGUAGE>
     <DOMNAME>/EACM/ZTPCA_28</DOMNAME>
-    <HEADLEN>09</HEADLEN>
+    <HEADLEN>55</HEADLEN>
     <SCRLEN1>10</SCRLEN1>
-    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN2>20</SCRLEN2>
     <SCRLEN3>40</SCRLEN3>
     <DDTEXT>F.I.R.R. - Type calculation and accounting - 1,3,5</DDTEXT>
     <REPTEXT>FIRR Calc</REPTEXT>
@@ -25,11 +25,11 @@
    <DD04_TEXTS>
     <item>
      <DDLANGUAGE>I</DDLANGUAGE>
-     <DDTEXT>F.I.R.R. - Tipo di calcolo e contabilizzazione - 1,3,5</DDTEXT>
-     <REPTEXT>FIRR Calc</REPTEXT>
+     <DDTEXT>F.I.R.R. - Tipo calcolo e contabilizz. - 1,3,5</DDTEXT>
+     <REPTEXT>FIRR - Tipo calcolo e contabilizzazione</REPTEXT>
      <SCRTEXT_S>FIRR 1,3,5</SCRTEXT_S>
-     <SCRTEXT_M>FIRR Calc</SCRTEXT_M>
-     <SCRTEXT_L>FIRR - Tipo calcolo e contabilizzazione</SCRTEXT_L>
+     <SCRTEXT_M>Calcolo FIRR</SCRTEXT_M>
+     <SCRTEXT_L>FIRR - Tipo calcolo e contabilizz.</SCRTEXT_L>
     </item>
    </DD04_TEXTS>
   </asx:values>

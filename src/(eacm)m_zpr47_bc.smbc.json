@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Notice periods",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZPR47_SB",
+    "serviceName": "/EACM/M_ZPR47_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "ZPR47",
+    "name": "/EACM/M_ZPR47_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Classification keys table",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZTCPR05_SB",
+    "serviceName": "/EACM/M_ZTCPR05_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "xEACMxC_ZTCPR05000",
+    "name": "/EACM/M_ZTCPR05_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Quarterly FISC posting",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZPR42_SB",
+    "serviceName": "/EACM/M_ZPR42_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "ZPR42",
+    "name": "/EACM/M_ZPR42_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

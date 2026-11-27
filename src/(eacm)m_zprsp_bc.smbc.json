@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Accrual balance-sheet accounts for commissions",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZPRSP_SB",
+    "serviceName": "/EACM/M_ZPRSP_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "xEACMxC_Zprsp",
+    "name": "/EACM/M_ZPRSP_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

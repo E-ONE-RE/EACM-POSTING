@@ -6,10 +6,10 @@
     <ROLLNAME>/EACM/ZCDEF</ROLLNAME>
     <DDLANGUAGE>E</DDLANGUAGE>
     <DOMNAME>/EACM/SAKNR</DOMNAME>
-    <HEADLEN>21</HEADLEN>
+    <HEADLEN>55</HEADLEN>
     <SCRLEN1>10</SCRLEN1>
     <SCRLEN2>20</SCRLEN2>
-    <SCRLEN3>21</SCRLEN3>
+    <SCRLEN3>40</SCRLEN3>
     <DDTEXT>Debit account/F.I.R.R.</DDTEXT>
     <REPTEXT>Debit account/F.I.R.R</REPTEXT>
     <SCRTEXT_S>D.account</SCRTEXT_S>
@@ -25,11 +25,11 @@
    <DD04_TEXTS>
     <item>
      <DDLANGUAGE>I</DDLANGUAGE>
-     <DDTEXT>Conto debito/F.I.R.R.?</DDTEXT>
-     <REPTEXT>Conto debito/F.I.R.R.</REPTEXT>
-     <SCRTEXT_S>C/Debito</SCRTEXT_S>
-     <SCRTEXT_M>Con. debito/F.I.R.R.</SCRTEXT_M>
-     <SCRTEXT_L>Conto debito/F.I.R.R.</SCRTEXT_L>
+     <DDTEXT>Conto addebito/F.I.R.R.</DDTEXT>
+     <REPTEXT>Conto addebito/F.I.R.R.</REPTEXT>
+     <SCRTEXT_S>Conto add.</SCRTEXT_S>
+     <SCRTEXT_M>Conto addebito/FIRR</SCRTEXT_M>
+     <SCRTEXT_L>Conto addebito/F.I.R.R.</SCRTEXT_L>
     </item>
    </DD04_TEXTS>
   </asx:values>

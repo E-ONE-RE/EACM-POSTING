@@ -1,5 +1,9 @@
 CLASS /eacm/bp_i_boll DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF /eacm/i_boll.
+protected section.
+private section.
 ENDCLASS.
 
-CLASS /eacm/bp_i_boll IMPLEMENTATION.
+
+
+CLASS /EACM/BP_I_BOLL IMPLEMENTATION.
 ENDCLASS.

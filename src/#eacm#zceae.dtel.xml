@@ -6,10 +6,12 @@
     <ROLLNAME>/EACM/ZCEAE</ROLLNAME>
     <DDLANGUAGE>E</DDLANGUAGE>
     <DOMNAME>/EACM/SAKNR</DOMNAME>
+    <HEADLEN>55</HEADLEN>
     <SCRLEN1>10</SCRLEN1>
-    <SCRLEN2>15</SCRLEN2>
-    <SCRLEN3>21</SCRLEN3>
+    <SCRLEN2>20</SCRLEN2>
+    <SCRLEN3>40</SCRLEN3>
     <DDTEXT>Agent/enasarco account</DDTEXT>
+    <REPTEXT>Agent/enas.acc.</REPTEXT>
     <SCRTEXT_S>A/e acc.</SCRTEXT_S>
     <SCRTEXT_M>Agent/enas.acc.</SCRTEXT_M>
     <SCRTEXT_L>Agent/enas.acc.</SCRTEXT_L>
@@ -23,10 +25,11 @@
    <DD04_TEXTS>
     <item>
      <DDLANGUAGE>I</DDLANGUAGE>
-     <DDTEXT>Conto agenti/enasarco</DDTEXT>
-     <SCRTEXT_S>Conto</SCRTEXT_S>
-     <SCRTEXT_M>agenti/enasarco</SCRTEXT_M>
-     <SCRTEXT_L>Conto agenti/enasarco</SCRTEXT_L>
+     <DDTEXT>Conto agente/Enasarco</DDTEXT>
+     <REPTEXT>Conto agente/Enasarco</REPTEXT>
+     <SCRTEXT_S>Conto A/E</SCRTEXT_S>
+     <SCRTEXT_M>Conto ag./Enasarco</SCRTEXT_M>
+     <SCRTEXT_L>Conto agente/Enasarco</SCRTEXT_L>
     </item>
    </DD04_TEXTS>
   </asx:values>

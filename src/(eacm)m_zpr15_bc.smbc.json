@@ -1,0 +1,21 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Statement document type table",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "/EACM/M_ZPR15_SB",
+    "serviceName": "/EACM/M_ZPR15_SD",
+    "serviceVersion": "0001",
+    "rootEntitySet": "ZPR15",
+    "name": "/EACM/M_ZPR15_BC",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": false
+  },
+  "appConfiguration": {
+    "listReport": {}
+  }
+}

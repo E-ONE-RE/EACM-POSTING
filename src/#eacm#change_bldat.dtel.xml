@@ -25,11 +25,11 @@
    <DD04_TEXTS>
     <item>
      <DDLANGUAGE>I</DDLANGUAGE>
-     <DDTEXT>Cambio data doc. contabilizzazione BLDAT ZPRIM-ZIMPRVSFC</DDTEXT>
-     <REPTEXT>Cambio data doc. contabilizzazione</REPTEXT>
-     <SCRTEXT_S>Cambio ctb</SCRTEXT_S>
-     <SCRTEXT_M>Cambio dt contab.</SCRTEXT_M>
-     <SCRTEXT_L>Cambio data doc. contabilizzazione</SCRTEXT_L>
+     <DDTEXT>Cambio data doc. contabile BLDAT ZPRIM-ZIMPRVSFC</DDTEXT>
+     <REPTEXT>Cambio data doc. contabile</REPTEXT>
+     <SCRTEXT_S>Camb. cont</SCRTEXT_S>
+     <SCRTEXT_M>Cambio contabilità</SCRTEXT_M>
+     <SCRTEXT_L>Cambio data doc. contabile</SCRTEXT_L>
     </item>
    </DD04_TEXTS>
   </asx:values>
